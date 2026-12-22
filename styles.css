@@ -1,0 +1,32 @@
+:root{--navy:#0E2534;--slate:#3B5362;--gold:#896128;--light-gold:#D9B06A;--cream:#F7F5F0;--head:'Fraunces',Georgia,serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--navy);font:1.15rem/1.75 'Source Sans 3',Arial,sans-serif;overflow-wrap:break-word}
+h1,h2,h3{font-family:var(--head);line-height:1.15;font-weight:600}h2{font-size:clamp(2rem,6vw,3.2rem);margin:.2em 0 .8em}h3{font-size:1.45rem}
+a{color:inherit}:focus-visible{outline:3px solid var(--light-gold);outline-offset:3px}
+img,video,iframe{display:block;max-width:100%;width:100%;height:auto;margin:1.2rem 0}iframe{aspect-ratio:16/9;border:0}
+.wrap{max-width:1060px;margin:auto;padding:0 22px}section{padding:72px 0;scroll-margin-top:52px}
+.label{color:var(--gold);font-weight:600;margin:0}
+.hero{min-height:92vh;display:flex;align-items:flex-end;padding:40px 0;color:#fff;background:linear-gradient(rgba(14,37,52,.35),rgba(14,37,52,.93)),var(--photo,linear-gradient(150deg,#3B5362,#0E2534)) center 25%/cover}
+.hero .wrap{width:100%}h1{font-size:clamp(2.7rem,9vw,5.6rem);margin:.2em 0}.intro{max-width:36em}
+.logo{width:min(430px,100%);margin:0 0 1.5rem;background:#fff;padding:14px 18px;border-radius:4px}footer .logo{width:200px}.wordmark{font:600 1.3rem var(--head)}.note{font-size:1rem;opacity:.8}
+.brand{margin-top:2rem;border-top:1px solid var(--light-gold);padding-top:1rem;display:inline-block}
+.btn,.close{display:inline-block;list-style:none;background:var(--gold);color:#fff;border:2px solid var(--gold);border-radius:3px;padding:12px 22px;font:600 1rem 'Source Sans 3',Arial,sans-serif;text-decoration:none;cursor:pointer}
+.line{background:none;color:inherit}
+nav{position:sticky;top:0;z-index:2;background:var(--navy);color:#fff;display:flex;flex-wrap:wrap;justify-content:center;column-gap:20px;padding:8px}nav a{text-decoration:none;font-size:1rem}
+article,.welcome h2,.welcome img,.welcome .ph,.welcome .label,.family .wrap{max-width:680px;margin-left:auto;margin-right:auto}
+blockquote{margin:2.5rem 0;padding:32px 26px;background:var(--navy);color:#fff;border-top:5px solid var(--light-gold)}blockquote p{font:400 1.8rem/1.35 var(--head);margin:0}blockquote h3{color:var(--light-gold);margin-top:0;font-size:1.1rem}
+.sign{font:600 1.6rem var(--head);border-top:1px solid var(--gold);padding-top:1rem}
+.stories,.pastor{background:#fff}.horizon{background:var(--slate);color:#fff}.horizon .label{color:#fff}
+.stories-grid,.three,.ways,.split{display:grid;gap:28px;align-items:start}
+.card{width:100%;background:var(--cream);color:var(--navy);padding:20px;border-bottom:4px solid var(--gold)}
+.date{color:var(--gold);font-weight:600}
+.ph{display:grid;place-items:center;aspect-ratio:3/2;width:100%;padding:16px;margin-top:1.2rem;margin-bottom:1.2rem;border:2px dashed var(--gold);background:#ece7dc;color:var(--navy);text-align:center;font-size:1rem}
+details>.btn{display:inline-block}details[open]>summary{margin-bottom:1rem}
+.prayer{background:var(--cream);border-left:5px solid var(--gold);padding:8px 26px;margin-top:2rem}.family .prayer{background:#fff}
+.gallery{columns:2 220px;gap:14px}.gallery>*{break-inside:avoid;margin:0 0 14px}
+.invitation{background:var(--navy);color:#fff;text-align:center}.invitation .label{color:var(--light-gold)}
+.ways>div{border:1px solid var(--slate);padding:24px}.ways .give{background:#fff;color:var(--navy);border-top:8px solid var(--gold)}address{font-style:normal;margin-bottom:1rem}
+footer{background:#081a26;color:#fff;text-align:center;padding:48px 20px}footer .logo,footer img{margin-left:auto;margin-right:auto}
+@media(min-width:800px){.stories-grid{grid-template-columns:1fr 1fr}.three{grid-template-columns:repeat(3,1fr)}.split{grid-template-columns:2fr 3fr}.ways{grid-template-columns:1fr 1.35fr 1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.letter{max-width:680px;margin:0 auto 2.5rem;text-align:left}.ways h4{font:600 1.15rem var(--head);margin:0}.ways{margin-bottom:3rem}
